@@ -1,7 +1,7 @@
 // components/Footer.js
 export default function Footer() {
   return (
-    <footer className="bg-[#1E1B4B] text-[#E5E7EB] py-16">
+    <footer className="bg-[#1E1B4B] text-[#E5E7EB] py-16 mt-24">
       <div className="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-3 gap-8">
 
         {/* BRAND */}

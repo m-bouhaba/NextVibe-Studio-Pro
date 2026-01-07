@@ -1,5 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
+import { Zap, Palette, Rocket, Search } from "lucide-react";
 
 export default function Home() {
   return (
@@ -65,7 +66,9 @@ export default function Home() {
           <div className="mt-16 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
             {/* CARD 1 */}
             <div className="bg-white p-8 rounded-2xl shadow-sm hover:shadow-md transition">
-              <div className="text-[#1E1B4B] text-3xl mb-4">⚡</div>
+              <div className="inline-flex p-3 rounded-xl bg-[#06B6D4]/10 mb-4">
+                <Zap className="w-6 h-6 text-[#06B6D4]" />
+              </div>
               <h3 className="text-lg font-semibold text-[#1E1B4B]">
                 Performance optimisée
               </h3>
@@ -77,7 +80,9 @@ export default function Home() {
 
             {/* CARD 2 */}
             <div className="bg-white p-8 rounded-2xl shadow-sm hover:shadow-md transition">
-              <div className="text-[#1E1B4B] text-3xl mb-4">🎨</div>
+              <div className="inline-flex p-3 rounded-xl bg-[#06B6D4]/10 mb-4">
+                <Palette className="w-6 h-6 text-[#06B6D4]" />
+              </div>
               <h3 className="text-lg font-semibold text-[#1E1B4B]">
                 Design moderne
               </h3>
@@ -89,7 +94,9 @@ export default function Home() {
 
             {/* CARD 3 */}
             <div className="bg-white p-8 rounded-2xl shadow-sm hover:shadow-md transition">
-              <div className="text-[#1E1B4B] text-3xl mb-4">🚀</div>
+              <div className="inline-flex p-3 rounded-xl bg-[#06B6D4]/10 mb-4">
+                <Rocket className="w-6 h-6 text-[#06B6D4]" />  
+              </div>
               <h3 className="text-lg font-semibold text-[#1E1B4B]">
                 Technologies récentes
               </h3>
@@ -101,7 +108,9 @@ export default function Home() {
 
             {/* CARD 4 */}
             <div className="bg-white p-8 rounded-2xl shadow-sm hover:shadow-md transition">
-              <div className="text-[#1E1B4B] text-3xl mb-4">🔍</div>
+              <div className="inline-flex p-3 rounded-xl bg-[#06B6D4]/10 mb-4">
+                <Search className="w-6 h-6 text-[#06B6D4]"/>
+              </div>
               <h3 className="text-lg font-semibold text-[#1E1B4B]">
                 SEO Friendly
               </h3>
@@ -130,7 +139,7 @@ export default function Home() {
           <div className="mt-16 grid grid-cols-1 md:grid-cols-3 gap-8">
             {/* CARD 1 */}
             <div
-              className="border border-gray-100 rounded-2xl p-8 
+              className="border border-gray-300 rounded-2xl p-8 
             hover:shadow-xl hover:-translate-y-2 transition-transform duration-300"
             >
               <h3 className="text-xl font-semibold text-[#1E1B4B]">
@@ -167,7 +176,7 @@ export default function Home() {
 
             {/* CARD 2 */}
             <div
-              className="border border-gray-100 rounded-2xl p-8 
+              className="border border-gray-300 rounded-2xl p-8 
             hover:shadow-xl hover:-translate-y-2 transition-transform duration-300"
             >
               <h3 className="text-xl font-semibold text-[#1E1B4B]">
@@ -204,7 +213,7 @@ export default function Home() {
 
             {/* CARD 3 */}
             <div
-              className="border border-gray-100 rounded-2xl p-8 
+              className="border border-gray-300 rounded-2xl p-8 
             hover:shadow-xl hover:-translate-y-2 transition-transform duration-300"
             >
               <h3 className="text-xl font-semibold text-[#1E1B4B]">
