@@ -12,7 +12,6 @@ import { useRouter } from "next/navigation";
 export default function ServicesPage() {
   const router = useRouter();
 
-
   const services = [
     {
       icon: Monitor,
@@ -24,7 +23,7 @@ export default function ServicesPage() {
         { icon: Search, text: "SEO optimisé pour une meilleure visibilité" },
         { icon: Smartphone, text: "Performance élevée et chargement rapide" },
       ],
-      image: "/images/services-web.jpg", // tu peux mettre ton image locale
+      image: "/vitrine.jpg", // tu peux mettre ton image locale
     },
     {
       icon: Code,
@@ -36,7 +35,7 @@ export default function ServicesPage() {
         { icon: Code, text: "Technologies récentes et éprouvées" },
         { icon: Zap, text: "Scalabilité et maintenabilité" },
       ],
-      image: "/images/services-app.jpg",
+      image: "/web.jpg",
     },
     {
       icon: Paintbrush,
@@ -51,14 +50,14 @@ export default function ServicesPage() {
         { icon: Monitor, text: "Design clair et cohérent" },
         { icon: Zap, text: "Parcours optimisé pour la conversion" },
       ],
-      image: "/images/services-uiux.jpg",
+      image: "/ui.jpg",
     },
   ];
 
   return (
     <div className="min-h-screen  pb-20">
       {/* HERO */}
-      <section className="px-6 py-16 bg-gradient-to-br from-[#06B6D4]/10 to-white">
+      <section className="px-6 py-16 bg-gradient-to-br from-[#06B6D4]/10 to-white pt-40">
         <div className="max-w-7xl mx-auto text-center">
           <h1 className="text-4xl sm:text-5xl font-bold text-[#1E1B4B] mb-6">
             Nos Services
@@ -139,10 +138,8 @@ export default function ServicesPage() {
       </section>
 
       {/* CTA */}
-       <section
-        className="py-18 bg-gradient-to-br from-[#1E1B4B] to-[#1E1A4D]">
-
-        <div className="max-w-7xl mx-auto px-6 text-center">
+      <section className="px-6 py-20">
+        <div className="max-w-6xl mx-auto bg-gradient-to-br from-[#1E1B4B] to-[#1E1A4D] rounded-2xl p-12 text-center">
           <h2 className="text-3xl sm:text-4xl font-bold text-white mb-4">
             Prêt à démarrer votre projet ?
           </h2>
@@ -150,7 +147,10 @@ export default function ServicesPage() {
             Contactez-nous dès aujourd'hui pour discuter de vos besoins et
             obtenir un devis personnalisé.
           </p>
-          <button className="bg-[#06B6D4] hover:bg-[#06B6D4]/90 text-white px-8 py-3 rounded-lg font-medium transition">
+          <button
+            onClick={() => router.push("/contact")}
+            className="bg-[#06B6D4] hover:bg-[#06B6D4]/90 text-white px-8 py-3 rounded-lg font-medium transition"
+          >
             Contactez-nous
           </button>
         </div>

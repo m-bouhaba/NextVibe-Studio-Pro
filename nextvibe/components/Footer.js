@@ -32,7 +32,7 @@ export default function Footer() {
         <div>
           <h4 className="text-lg font-semibold text-white mb-4">Contact</h4>
           <p className="text-[#E5E7EB]">contact@nextvibe.studio</p>
-          <p className="text-[#E5E7EB] mt-1">+33 1 23 45 67 89</p>
+          <p className="text-[#E5E7EB] mt-1">+212 600 00 00 00</p>
         </div>
 
       </div>
